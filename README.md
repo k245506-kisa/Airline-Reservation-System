@@ -106,7 +106,7 @@ This project is an educational prototype and has the following limitations:
 - Information is stored in Python dictionaries and is lost when the program closes.
 - Blockchain consensus, transaction verification and gas fees are not implemented.
 
-#Future Improvements
+# Future Improvements
 
 The project can be extended through:
 
@@ -117,7 +117,7 @@ The project can be extended through:
 - Implementing a database or decentralized storage solution.
 - Adding a user-friendly graphical interface.
 
-#Conclusion
+# Conclusion
 
 The project demonstrates how airline ticketing operations can be automated through predefined rules inspired by blockchain and smart contract technology. It provides a practical Python simulation of booking, escrow, refund, resale and settlement processes.
 
